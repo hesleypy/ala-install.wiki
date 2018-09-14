@@ -6,7 +6,7 @@
 
 Também chamado de *Ansible Management*, é a máquina responsável pelo controle dos hosts utilizados pelo portal. Seu acesso deve ser realizado via SSH.
 
-Nome | Distribuição
+Hostname | Distribuição
 :-- | :--
 SIBBR-SSH | [Ubuntu](https://www.ubuntu.com/) 16.04 LTS
 
@@ -29,7 +29,7 @@ sudo pip install -I ansible==2.5.4
 
 São as máquinas utilizadas para as validações de funcionalidades candidatas a promoção em produção. Já foram criadas conforme tabela abaixo e configuradas de acordo com os passos subsequentes.
 
-Nome | Descrição
+Hostname | Descrição
 :-- | :--
 SIBBR-PORTAL | Portal ALA
 SIBBR-POSTGRESQL | Repositório de dados
@@ -48,7 +48,7 @@ mkdir ~/Documents && mkdir ~/Documents/github && cd ~/Documents/github && git cl
 
 **1.** Configurar *IP*
 
-Será necessário ter configurado no arquivo `/etc/hosts`, qual IP esta relacionado aos hostnames, para que o **ansible** faça o ssh corretamente, por exemplo:
+Será necessário ter configurado no arquivo `/etc/hosts`, qual IP esta relacionado aos **hostnames**, para que o **ansible** faça o ssh corretamente, por exemplo:
 
 ```
 11.11.11.11	sibbr-cassandra
@@ -72,7 +72,7 @@ cd ala-install/ansible && ansible-playbook ala-portal-hmg-br.yml -i inventories/
 
 **1.** Configurar *IP*
 
-Será necessário ter configurado no arquivo `/etc/hosts`, qual IP esta relacionado aos hostnames, para que o **ansible** faça o ssh corretamente, por exemplo:
+Será necessário ter configurado no arquivo `/etc/hosts`, qual IP esta relacionado aos **hostnames**, para que o **ansible** faça o ssh corretamente, por exemplo:
 
 ```
 11.11.11.11	sibbr-postgresql
