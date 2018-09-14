@@ -4,7 +4,7 @@
 
 ### Host para instalação
 
-Também chamado de *Ansible Management*, é a máquina responsável pelo controle dos hosts utilizados pelo portal. Seu acesso deve ser realizado via SSH.
+Também chamado de *Ansible Management*, é a máquina responsável pelo controle dos hosts utilizados pelo portal. Seu acesso deve ser realizado via `ssh`.
 
 Hostname | Distribuição
 :-- | :--
