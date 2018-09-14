@@ -62,7 +62,7 @@ cd ala-install/ansible && ansible-playbook ala-portal-hmg-br.yml -i inventories/
 ```
 > **Nota:**
 > - Substituir **<USERNAME_HERE>** pelo usuário com acesso administrativo.
-> - Serão solicitados 2 senhas de acesso: Uma senha para o `ssh`, e outra senha para executar as configurações com o `sudo` habilitado.
+> - Serão solicitados **2 senhas de acesso**: Uma senha para o `ssh`, e outra senha para executar as configurações com o `sudo` habilitado.
 
 **3.** Acessar *Portal*
 
@@ -86,7 +86,7 @@ cd ala-install/ansible && ansible-playbook ala-portal-espacial-hmg-br.yml -i inv
 ```
 > **Nota:**
 > - Substituir **<USERNAME_HERE>** pelo usuário com acesso administrativo.
-> - Serão solicitados 2 senhas de acesso: Uma senha para o `ssh`, e outra senha para executar as configurações com o `sudo` habilitado.
+> - Serão solicitados **2 senhas de acesso**: Uma senha para o `ssh`, e outra senha para executar as configurações com o `sudo` habilitado.
 
 **3.** Acessar *Portal Espacial*
 
