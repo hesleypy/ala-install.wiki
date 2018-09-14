@@ -66,7 +66,7 @@ cd ala-install/ansible && ansible-playbook ala-portal-hmg-br.yml -i inventories/
 
 **3.** Acessar *Portal*
 
-> <http://ala.sibbr.rnp.br>
+> :rocket: <http://ala.sibbr.rnp.br>
 
 ### Portal Espacial ALA
 
@@ -90,4 +90,4 @@ cd ala-install/ansible && ansible-playbook ala-portal-espacial-hmg-br.yml -i inv
 
 **3.** Acessar *Portal Espacial*
 
-> <http://sibbr-portal-espacial.rnp.br>
+> :rocket: <http://sibbr-portal-espacial.rnp.br>
