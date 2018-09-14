@@ -61,7 +61,7 @@ Será necessário ter configurado no arquivo `/etc/hosts`, qual IP esta relacion
 cd ala-install/ansible && ansible-playbook ala-portal-hmg-br.yml -i inventories/sibbr-portal -u <USERNAME_HERE> -k -K -b
 ```
 > **Nota:**
-> - Substituir **<USERNAME_HERE>** pelo usuário de acesso administrativo.
+> - Substituir **<USERNAME_HERE>** pelo usuário com acesso administrativo.
 > - Serão solicitados 2 senhas de acesso: Uma senha para o `ssh`, e outra senha para executar as configurações com o `sudo` habilitado.
 
 **3.** Acessar *Portal*
@@ -85,7 +85,7 @@ Será necessário ter configurado no arquivo `/etc/hosts`, qual IP esta relacion
 cd ala-install/ansible && ansible-playbook ala-portal-espacial-hmg-br.yml -i inventories/sibbr-portal-espacial -u <USERNAME_HERE> -k -K -b
 ```
 > **Nota:**
-> - Substituir **<USERNAME_HERE>** pelo usuário de acesso administrativo.
+> - Substituir **<USERNAME_HERE>** pelo usuário com acesso administrativo.
 > - Serão solicitados 2 senhas de acesso: Uma senha para o `ssh`, e outra senha para executar as configurações com o `sudo` habilitado.
 
 **3.** Acessar *Portal Espacial*
