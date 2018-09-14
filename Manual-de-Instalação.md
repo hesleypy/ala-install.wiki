@@ -48,7 +48,7 @@ mkdir ~/Documents && mkdir ~/Documents/github && cd ~/Documents/github && git cl
 
 **1.** Configurar *IP*
 
-Será necessário ter configurado no arquivo `/etc/hosts`, qual **IP** esta relacionado aos **hostnames**, para que o **ansible** faça o ssh corretamente, por exemplo:
+Será necessário ter configurado no arquivo `/etc/hosts`, qual **IP** esta relacionado aos **hostnames**, para que o *ansible* faça o `ssh` corretamente, por exemplo:
 
 ```
 11.11.11.11	sibbr-cassandra
@@ -72,7 +72,7 @@ cd ala-install/ansible && ansible-playbook ala-portal-hmg-br.yml -i inventories/
 
 **1.** Configurar *IP*
 
-Será necessário ter configurado no arquivo `/etc/hosts`, qual **IP** esta relacionado aos **hostnames**, para que o **ansible** faça o ssh corretamente, por exemplo:
+Será necessário ter configurado no arquivo `/etc/hosts`, qual **IP** esta relacionado aos **hostnames**, para que o *ansible* faça o `ssh` corretamente, por exemplo:
 
 ```
 11.11.11.11	sibbr-postgresql
