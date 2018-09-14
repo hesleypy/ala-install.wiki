@@ -1,1 +1,3 @@
-Welcome to the ala-install wiki!
+**Páginas**
+
+*  [Manual de instalação](Manual-de-Instalação)
